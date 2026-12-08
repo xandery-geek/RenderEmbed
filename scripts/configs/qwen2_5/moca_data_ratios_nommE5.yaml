@@ -1,0 +1,30 @@
+# Per-subset training weight/sample-cap for moca-embed/MoCa-CL-Pairs, mirroring MetaEmbed's
+# scripts/moca_data_ratios_v3_nommE5.yaml (https://github.com/facebookresearch/MetaEmbed) so our
+# training mix matches theirs. "nommE5" == excludes the mmE5-synthetic category; every subset
+# below is available in moca-embed/MoCa-CL-Pairs.
+A-OKVQA: {weight: 1.0, num_samples: 50000}
+CIRR: {weight: 1.0, num_samples: 50000}
+ChartQA: {weight: 1.0, num_samples: 50000}
+DocVQA: {weight: 1.0, num_samples: 50000}
+HatefulMemes: {weight: 0.5, num_samples: 10000}
+ImageNet_1K: {weight: 1.0, num_samples: 100000}
+InfographicsVQA: {weight: 1.0, num_samples: 50000}
+MSCOCO: {weight: 2.0, num_samples: 100000}
+MSCOCO_i2t: {weight: 1.0, num_samples: 100000}
+MSCOCO_t2i: {weight: 1.0, num_samples: 100000}
+N24News: {weight: 1.0, num_samples: 50000}
+NIGHTS: {weight: 0.5, num_samples: 50000}
+OK-VQA: {weight: 0.5, num_samples: 10000}
+SUN397: {weight: 0.5, num_samples: 10000}
+VOC2007: {weight: 0.5, num_samples: 10000}
+VisDial: {weight: 1.0, num_samples: 50000}
+Visual7W: {weight: 1.0, num_samples: 50000}
+VisualNews_i2t: {weight: 1.0, num_samples: 100000}
+VisualNews_t2i: {weight: 1.0, num_samples: 100000}
+WebQA: {weight: 1.0, num_samples: 50000}
+ArxivQA: {weight: 1.0, num_samples: 50000}
+InfoSeek_it2it: {weight: 1.0, num_samples: 50000}
+InfoSeek_it2t: {weight: 1.0, num_samples: 50000}
+TAT-DQA: {weight: 1.0, num_samples: 50000}
+tevatron_colpali: {weight: 5.0, num_samples: 999999}
+visrag_ind: {weight: 5.0, num_samples: 999999}
